@@ -10,7 +10,7 @@
 
 ---
 
-### 👋 À propos
+### À propos
 - **3 ans d'expérience data en alternance** : Dayuse (acquisition, réservation d'hôtels) et OPmobility (équipementier automobile).
 - Je requête la donnée en **SQL sur Snowflake**, je construis des **dashboards** utilisés au quotidien et je transforme les analyses en **recommandations**.
 - 🎓 Master Data & IA à l'EFREI · MSc Data Management (INSEEC).
