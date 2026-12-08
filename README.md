@@ -30,6 +30,8 @@
 ### 📊 Projets
 | Projet | Question | Ce que j'ai fait |
 |---|---|---|
+| [**Réservations d'hôtels (SQL)**](https://github.com/amazightahir-collab/analyse-sql-reservations-hotel) | Qu'est-ce qui fait annuler les clients, et quels segments rapportent ? | 7 requêtes SQL (CTE, fonctions de fenêtre) sur 119 390 réservations → recommandations |
+| [**Marché automobile européen**](https://github.com/amazightahir-collab/analyse-marche-automobile-europe) | Comment évolue le mix des motorisations dans 8 pays de l'UE ? | Données Eurostat, analyse Python, tableau de bord Excel interactif |
 | [**Analyse des ventes e-commerce**](https://github.com/amazightahir-collab/analyse-ventes-online-retail) | D'où vient le chiffre d'affaires, et quels clients cibler ? | EDA sur 390 000+ lignes, ANOVA par pays, segmentation K-Means de 4 338 clients |
 | [**A/B test conversion**](https://github.com/amazightahir-collab/ab-test-conversion) | La variante B convertit-elle mieux ? | z-test, intervalles de confiance, régression logistique → ne pas déployer B |
 | [**Analyse exploratoire Census**](https://github.com/amazightahir-collab/exploration-kaggle) | Quels facteurs sont liés à un revenu > 50 K$ ? | Nettoyage, enrichissement et dataviz de 32 561 lignes |
